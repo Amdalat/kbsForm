@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            padding: 0;
+            margin: 0;
+        }
+
+        #assignment{
+            width: 700px;
+            margin: auto;
+            max-width: 1024px;
+        }
+
+        #header{
+            background-color: blue;
+            text-align: center;
+            padding: 5px;
+            color: white;
+        }
+
+        .formfield{
+            display: flex;
+            flex-direction: column;
+            padding: 20px 30px;
+        }
+
+        /* error message */
+        .formfield p {
+            color: red;
+            padding: 0;
+            margin: 0;
+        }
+
+        label{
+            color: grey;
+            font-size: 20px;
+        }
+        #checkboxfield{
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        input[type=checkbox]{
+            width: 30px;
+            height: 30px;
+        }
+
+        input{
+            border-radius: 10px;
+            padding: 15px;
+            margin: 10px 0;
+        }
+
+        button{
+            background-color: blue;
+            border: none;
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+            width: 100%;
+            color: white;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div id="assignment">
+        <!-- header -->
+        <div id="header">
+            <h2>Create Account</h2>
+            <p>Join our community today!</p>
+        </div>
+
+        <!-- form -->
+        <form action="">
+            <div class="formfield">
+                <label for="" id="name">Full name</label>
+                <input type="text">
+                <p></p>
+            </div>
+            <div class="formfield">
+                <label for="" id="email">Email Address</label>
+                <input type="text">
+                <p></p>
+            </div>
+            <div class="formfield">
+                <label for="" id="password">Password</label>
+                <input type="text">
+                <p></p>
+            </div>
+            <div class="formfield">
+                <label for="" id="cpassword">Confirm Password</label>
+                <input type="text">
+                <p></p>
+            </div>
+
+            <div class="formfield" >
+                <label for="" id="checkboxfield">
+                    <input type="checkbox" name="checkbox" id="checkbox"> I agree to the <a href="#">Terms and Conditions</a></label>
+                <p></p>
+            </div>
+
+        </form>
+
+        <button>Create Account</button>
+    </div>
+    
+
+
+
+    <script src="index.js"></script>
+</body>
+</html>
